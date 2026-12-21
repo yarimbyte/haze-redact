@@ -20,6 +20,11 @@ Kodunuz 481 920, kartın süresi ayın 4'ünde doluyor.
 Kodunuz [gizlendi], kartın süresi ayın 4'ünde doluyor.
 ```
 
+Bugün kendi asistanımızda böyle görünüyor, şifre uydurma. Değer yalnızca kartta açılıyor; sohbete geri yapıştırılınca
+modele gitmeden gizleniyor. Bu ekran projenin parçası değil.
+
+![Sohbet ekranı: kartta uydurma bir şifre görünüyor, aynı şifre mesaj olarak gönderilince gizli işaretine dönüşüyor](images/hidden-in-chat.png)
+
 ## Nasıl davranacak
 
 - Türkçe ve İngilizce anlar, değer birkaç satıra bölünse de bulur.
