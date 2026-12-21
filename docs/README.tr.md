@@ -2,8 +2,6 @@
 
 [🇬🇧 English](../README.md)
 
-**Metindeki şifre, kod ve kart numaralarını yapay zekâyla ya da başkasıyla paylaşmadan önce gizler.**
-
 Bir maili, logu ya da sohbeti ChatGPT'ye yapıştırıyorsunuz, içinde şifre olduğunu iş işten geçince fark ediyorsunuz. Bu araç önce o değerleri gizler, kalanı okunur bırakır.
 
 > 🚧 **Yapım aşamasında: burada henüz kod yok.** İlk hâli kendi evimde çalışıyor, sizin de kurabileceğiniz bir şeye

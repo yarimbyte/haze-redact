@@ -2,8 +2,6 @@
 
 [🇹🇷 Türkçe](docs/README.tr.md)
 
-**Hides passwords, codes and card numbers in a text before you share it with an AI or anyone else.**
-
 You paste an email, a log or a chat into ChatGPT and notice too late that there was a password in it. This hides such values first and leaves the rest readable.
 
 > 🚧 **In progress: there is no code here yet.** A first version runs in my own home; I am turning it into something you
