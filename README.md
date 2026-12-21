@@ -20,6 +20,11 @@ Your code is 481 920, the card ends the 4th.
 Your code is [hidden], the card ends the 4th.
 ```
 
+This is how it looks in our own assistant today, with a made-up password. The value opens only on the card; pasted back
+into the chat, it is hidden before the model sees it. The screen is not part of this project.
+
+![A chat in Turkish: a card shows a made-up password, and the same password sent as a message appears as a hidden marker](docs/images/hidden-in-chat.png)
+
 ## How it will behave
 
 - Understands Turkish and English, also when a value is split over several lines.
